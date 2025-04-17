@@ -1,41 +1,41 @@
 # Documentation
 - x86 Assembly
     - Registers
-    - [Instruction set](instruction_set.md)
-    - [Sections](sections.md)
+    - [Instruction set](instruction_set)
+    - [Sections](sections)
     - Modes
-        - [Real Mode](real_mode.md)
-        - [Protected Mode](protected_mode.md)
+        - [Real Mode](real_mode)
+        - [Protected Mode](protected_mode)
         - Long Mode
-    - [BIOS - Boot](BIOS_Boot.md)
+    - [BIOS - Boot](BIOS_Boot)
 - x86 Assembly and C
-    - [Cross compiler](crosscompiler.md)
+    - [Cross compiler](crosscompiler)
     - Compiler
-        - [Compile Assembly](compileAssembly.md)
-        - [Compile C](compileC.md)
-    - [Link the Kernel](linkKernel.md)
+        - [Compile Assembly](compileAssembly)
+        - [Compile C](compileC)
+    - [Link the Kernel](linkKernel)
 - Structs / Techniques / Chips / Quirks
-    - [A20 Line](A20_Line.md)
-    - [IDT](IDT.md)
-    - [GDT](GDT.md)
-    - [TSS](TSS.md)
-    - [PIC (HardwareInterrupts)](HardwareInterrupts.md)
+    - [A20 Line](A20_Line)
+    - [IDT](IDT)
+    - [GDT](GDT)
+    - [TSS](TSS)
+    - [PIC (HardwareInterrupts)](HardwareInterrupts)
 - Memory management
-    - [MMU (Paging)](paging.md)
-    - [Heap](heap.md)
+    - [MMU (Paging)](paging)
+    - [Heap](heap)
 - FileSystem
-    - [VFS (Virtual File System)](vfs.md)
-    - [Fat](Fat.md)
+    - [VFS (Virtual File System)](vfs)
+    - [Fat](Fat)
 - Driver
     - Disk
         - SATA
-            - [ATA PIO](disk_ata_pio.md)
+            - [ATA PIO](disk_ata_pio)
             - AHCI
-    - [Keyboard (ps2)](keyboard_ps2.md)
-- [Virtual Keyboard Layer](virtualKeyboardLayer.md)
-- [Userland](Userland.md)
-    - [Kernel and process communication](process_kernel_talk.md)
-    - [Linking stdlib](linking_stdlib.md)
+    - [Keyboard (ps2)](keyboard_ps2)
+- [Virtual Keyboard Layer](virtualKeyboardLayer)
+- [Userland](Userland)
+    - [Kernel and process communication](process_kernel_talk)
+    - [Linking stdlib](linking_stdlib)
     - Stdlib
-- [Processes and Tasks](processesTasks.md)
-- [ELF Files](elf.md)
+- [Processes and Tasks](processesTasks)
+- [ELF Files](elf)
