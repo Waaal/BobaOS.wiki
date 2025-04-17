@@ -1,41 +1,41 @@
 # Documentation
 - x86 Assembly
     - Registers
-    - [Instruction set](x86Assembly/instruction_set.md)
-    - [Sections](x86Assembly/sections.md)
+    - [Instruction set](instruction_set.md)
+    - [Sections](sections.md)
     - Modes
-        - [Real Mode](assembly_modes/real_mode.md)
-        - [Protected Mode](assembly_modes/protected_mode.md)
+        - [Real Mode](real_mode.md)
+        - [Protected Mode](protected_mode.md)
         - Long Mode
-    - [BIOS - Boot](x86Assembly/BIOS_Boot.md)
+    - [BIOS - Boot](BIOS_Boot.md)
 - x86 Assembly and C
-    - [Cross compiler](assemblyAndC/crosscompiler.md)
+    - [Cross compiler](crosscompiler.md)
     - Compiler
-        - [Compile Assembly](assemblyAndC/compileAssembly.md)
-        - [Compile C](assemblyAndC/compileC.md)
-    - [Link the Kernel](assemblyAndC/linkKernel.md)
+        - [Compile Assembly](compileAssembly.md)
+        - [Compile C](compileC.md)
+    - [Link the Kernel](linkKernel.md)
 - Structs / Techniques / Chips / Quirks
-    - [A20 Line](STCQ/A20_Line.md)
-    - [IDT](STCQ/IDT.md)
-    - [GDT](STCQ/GDT.md)
-    - [TSS](STCQ/TSS.md)
-    - [PIC (HardwareInterrupts)](STCQ/HardwareInterrupts.md)
+    - [A20 Line](A20_Line.md)
+    - [IDT](IDT.md)
+    - [GDT](GDT.md)
+    - [TSS](TSS.md)
+    - [PIC (HardwareInterrupts)](HardwareInterrupts.md)
 - Memory management
-    - [MMU (Paging)](memoryManagement/paging.md)
-    - [Heap](memoryManagement/heap.md)
+    - [MMU (Paging)](paging.md)
+    - [Heap](heap.md)
 - FileSystem
-    - [VFS (Virtual File System)](fs/vfs.md)
-    - [Fat](fs/Fat.md)
+    - [VFS (Virtual File System)](vfs.md)
+    - [Fat](Fat.md)
 - Driver
     - Disk
         - SATA
-            - [ATA PIO](driver/disk_ata_pio.md)
+            - [ATA PIO](disk_ata_pio.md)
             - AHCI
-    - [Keyboard (ps2)](driver/keyboard_ps2.md)
-- [Virtual Keyboard Layer](keyboard/virtualKeyboardLayer.md)
-- [Userland](userland/Userland.md)
-    - [Kernel and process communication](userland/process_kernel_talk.md)
-    - [Linking stdlib](userland/linking_stdlib.md)
+    - [Keyboard (ps2)](keyboard_ps2.md)
+- [Virtual Keyboard Layer](virtualKeyboardLayer.md)
+- [Userland](Userland.md)
+    - [Kernel and process communication](process_kernel_talk.md)
+    - [Linking stdlib](linking_stdlib.md)
     - Stdlib
-- [Processes and Tasks](Processes_and_Tasks/processesTasks.md)
-- [ELF Files](Processes_and_Tasks/elf.md)
+- [Processes and Tasks](processesTasks.md)
+- [ELF Files](elf.md)
